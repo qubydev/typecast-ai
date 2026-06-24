@@ -1,0 +1,25 @@
+Command: C:\Users\malay\Documents\Reverse Engineering\typecast-ai\.venv\Scripts\python.exe main.py --input input.txt --out stress_runs\run_07\output.wav --chunks-dir stress_runs\run_07\chunks
+
+Prepared 4 chunks.
+  001: 2977 chars
+  002: 2879 chars
+  003: 2966 chars
+  004: 758 chars
+Submitted 4 chunks.
+Done 0/4 chunks
+Done 0/4 chunks
+Done 1/4 chunks
+Done 1/4 chunks
+Done 1/4 chunks
+Done 1/4 chunks
+Done 1/4 chunks
+Done 4/4 chunks
+Resolving CDN URL for chunk 1/4
+Downloading chunk 1/4
+Resolving CDN URL for chunk 2/4
+Downloading chunk 2/4
+Resolving CDN URL for chunk 3/4
+Downloading chunk 3/4
+Resolving CDN URL for chunk 4/4
+Downloading chunk 4/4
+Done: C:\Users\malay\Documents\Reverse Engineering\typecast-ai\stress_runs\run_07\output.wav
